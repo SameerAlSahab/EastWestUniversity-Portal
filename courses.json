@@ -3,9 +3,9 @@
   "website": "https://ewu-faculty-explorer.azurewebsites.net/",
   "semester_id": 142,
   "semester_name": "Spring 2027",
-  "last_refreshed_at": "2026-12-08T13:27:19.548059+00:00",
-  "last_refreshed_timestamp": 1796736439.5480585,
-  "total_courses": 2686,
+  "last_refreshed_at": "2026-12-09T18:07:56.492421+00:00",
+  "last_refreshed_timestamp": 1796839676.4924212,
+  "total_courses": 2687,
   "courses": [
     {
       "id": "ACT101-1",
@@ -1497,8 +1497,8 @@
       "email": "",
       "section_id": 76776,
       "seat_capacity": 36,
-      "seat_taken": 33,
-      "seats_available": 3,
+      "seat_taken": 34,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -2005,8 +2005,8 @@
       "email": "",
       "section_id": 76792,
       "seat_capacity": 33,
-      "seat_taken": 24,
-      "seats_available": 9,
+      "seat_taken": 25,
+      "seats_available": 8,
       "status": "Open",
       "slots": [
         {
@@ -2027,8 +2027,8 @@
       "email": "",
       "section_id": 76786,
       "seat_capacity": 33,
-      "seat_taken": 12,
-      "seats_available": 21,
+      "seat_taken": 13,
+      "seats_available": 20,
       "status": "Open",
       "slots": [
         {
@@ -2953,8 +2953,8 @@
       "email": "",
       "section_id": 75120,
       "seat_capacity": 10,
-      "seat_taken": 6,
-      "seats_available": 4,
+      "seat_taken": 7,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -3137,8 +3137,8 @@
       "email": "abdullah.mahfuz@ewubd.edu",
       "section_id": 75116,
       "seat_capacity": 12,
-      "seat_taken": 8,
-      "seats_available": 4,
+      "seat_taken": 9,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -3522,10 +3522,10 @@
       "initial": "SKMR",
       "email": "shaikh.rahman@ewubd.edu",
       "section_id": 75124,
-      "seat_capacity": 31,
+      "seat_capacity": 32,
       "seat_taken": 31,
-      "seats_available": 0,
-      "status": "Full",
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "ST 03:10 PM - 04:40 PM",
@@ -3567,8 +3567,8 @@
       "email": "",
       "section_id": 75132,
       "seat_capacity": 200,
-      "seat_taken": 70,
-      "seats_available": 130,
+      "seat_taken": 72,
+      "seats_available": 128,
       "status": "Open",
       "slots": [
         {
@@ -4224,9 +4224,9 @@
       "initial": "SKMR",
       "email": "shaikh.rahman@ewubd.edu",
       "section_id": 76833,
-      "seat_capacity": 8,
+      "seat_capacity": 7,
       "seat_taken": 4,
-      "seats_available": 4,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -5175,8 +5175,8 @@
       "email": "iftekhar.dipta@ewubd.edu",
       "section_id": 75167,
       "seat_capacity": 38,
-      "seat_taken": 30,
-      "seats_available": 8,
+      "seat_taken": 31,
+      "seats_available": 7,
       "status": "Open",
       "slots": [
         {
@@ -7232,14 +7232,14 @@
       "course_code": "CHE7208",
       "section": 1,
       "department": "Department of Mathematics and Data Science",
-      "faculty_name": "TBA",
-      "initial": "TBA",
-      "email": "",
+      "faculty_name": "DR. THAMINA ACTER",
+      "initial": "DTMA",
+      "email": "aktermina10@ewubd.edu",
       "section_id": 76667,
       "seat_capacity": 32,
-      "seat_taken": 30,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_taken": 32,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "SR 08:30 AM - 10:00 AM",
@@ -7258,14 +7258,14 @@
       "course_code": "CHE7208",
       "section": 2,
       "department": "Department of Mathematics and Data Science",
-      "faculty_name": "TBA",
-      "initial": "TBA",
-      "email": "",
+      "faculty_name": "Dr. Nasima Akter Mukta",
+      "initial": "MUKTA",
+      "email": "nasima.mukta@ewubd.edu",
       "section_id": 76668,
       "seat_capacity": 32,
-      "seat_taken": 30,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_taken": 32,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "R 10:10 AM - 12:10 PM",
@@ -7284,9 +7284,9 @@
       "course_code": "CHE7208",
       "section": 3,
       "department": "Department of Mathematics and Data Science",
-      "faculty_name": "TBA",
-      "initial": "TBA",
-      "email": "",
+      "faculty_name": "DR. ZUBAIR HASAN",
+      "initial": "ZUH",
+      "email": "zhasan@ewubd.edu",
       "section_id": 77169,
       "seat_capacity": 32,
       "seat_taken": 30,
@@ -7319,9 +7319,9 @@
       "email": "",
       "section_id": 76670,
       "seat_capacity": 32,
-      "seat_taken": 31,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 32,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "TR 03:10 PM - 04:40 PM",
@@ -8397,8 +8397,8 @@
       "email": "",
       "section_id": 75212,
       "seat_capacity": 35,
-      "seat_taken": 9,
-      "seats_available": 26,
+      "seat_taken": 18,
+      "seats_available": 17,
       "status": "Open",
       "slots": [
         {
@@ -8904,16 +8904,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "R 08:30 AM - 10:00 AM",
-          "room": "AB1-802"
-        },
-        {
           "time": "S 08:30 AM - 10:00 AM",
           "room": "AB1-801"
+        },
+        {
+          "time": "R 08:30 AM - 10:00 AM",
+          "room": "AB1-802"
         }
       ],
-      "time_slot_display": "R 08:30 AM - 10:00 AM \u2022 S 08:30 AM - 10:00 AM",
-      "room_display": "AB1-802, AB1-801"
+      "time_slot_display": "S 08:30 AM - 10:00 AM \u2022 R 08:30 AM - 10:00 AM",
+      "room_display": "AB1-801, AB1-802"
     },
     {
       "id": "CSE106-2",
@@ -9304,16 +9304,16 @@
           "room": "110"
         },
         {
-          "time": "T 11:50 AM - 01:20 PM",
-          "room": "AB1-501"
-        },
-        {
           "time": "S 11:50 AM - 02:50 PM",
           "room": "Project"
+        },
+        {
+          "time": "T 11:50 AM - 01:20 PM",
+          "room": "AB1-501"
         }
       ],
-      "time_slot_display": "R 11:50 AM - 01:20 PM \u2022 T 11:50 AM - 01:20 PM \u2022 S 11:50 AM - 02:50 PM",
-      "room_display": "110, AB1-501, Project"
+      "time_slot_display": "R 11:50 AM - 01:20 PM \u2022 S 11:50 AM - 02:50 PM \u2022 T 11:50 AM - 01:20 PM",
+      "room_display": "110, Project, AB1-501"
     },
     {
       "id": "CSE110-5",
@@ -11270,16 +11270,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "S 03:10 PM - 05:10 PM",
-          "room": "548 (Electrical Circuit Lab)"
-        },
-        {
           "time": "MW 11:50 AM - 01:20 PM",
           "room": "AB1-502"
+        },
+        {
+          "time": "S 03:10 PM - 05:10 PM",
+          "room": "548 (Electrical Circuit Lab)"
         }
       ],
-      "time_slot_display": "S 03:10 PM - 05:10 PM \u2022 MW 11:50 AM - 01:20 PM",
-      "room_display": "548 (Electrical Circuit Lab), AB1-502"
+      "time_slot_display": "MW 11:50 AM - 01:20 PM \u2022 S 03:10 PM - 05:10 PM",
+      "room_display": "AB1-502, 548 (Electrical Circuit Lab)"
     },
     {
       "id": "CSE251-7",
@@ -12330,16 +12330,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "MW 11:50 AM - 01:20 PM",
-          "room": "AB2-702"
-        },
-        {
           "time": "S 01:30 PM - 03:30 PM",
           "room": "224 (Multi Media and Image Processing Lab)"
+        },
+        {
+          "time": "MW 11:50 AM - 01:20 PM",
+          "room": "AB2-702"
         }
       ],
-      "time_slot_display": "MW 11:50 AM - 01:20 PM \u2022 S 01:30 PM - 03:30 PM",
-      "room_display": "AB2-702, 224 (Multi Media and Image Processing Lab)"
+      "time_slot_display": "S 01:30 PM - 03:30 PM \u2022 MW 11:50 AM - 01:20 PM",
+      "room_display": "224 (Multi Media and Image Processing Lab), AB2-702"
     },
     {
       "id": "CSE325-9",
@@ -14169,8 +14169,8 @@
       "email": "",
       "section_id": 75975,
       "seat_capacity": 400,
-      "seat_taken": 76,
-      "seats_available": 324,
+      "seat_taken": 77,
+      "seats_available": 323,
       "status": "Open",
       "slots": [
         {
@@ -15626,16 +15626,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "S 11:50 AM - 01:20 PM",
-          "room": "437 (Cyber Security Lab)"
-        },
-        {
           "time": "SR 08:30 AM - 10:00 AM",
           "room": "AB2-402"
+        },
+        {
+          "time": "S 11:50 AM - 01:20 PM",
+          "room": "437 (Cyber Security Lab)"
         }
       ],
-      "time_slot_display": "S 11:50 AM - 01:20 PM \u2022 SR 08:30 AM - 10:00 AM",
-      "room_display": "437 (Cyber Security Lab), AB2-402"
+      "time_slot_display": "SR 08:30 AM - 10:00 AM \u2022 S 11:50 AM - 01:20 PM",
+      "room_display": "AB2-402, 437 (Cyber Security Lab)"
     },
     {
       "id": "CSE477-4",
@@ -16642,9 +16642,9 @@
       "initial": "DSR",
       "email": "srana@ewubd.edu",
       "section_id": 77131,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 2,
-      "seats_available": 38,
+      "seats_available": 28,
       "status": "Open",
       "slots": [
         {
@@ -16664,9 +16664,9 @@
       "initial": "TBA",
       "email": "",
       "section_id": 77128,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 1,
-      "seats_available": 39,
+      "seats_available": 29,
       "status": "Open",
       "slots": [
         {
@@ -16686,9 +16686,9 @@
       "initial": "SAH",
       "email": "syed.hossain@ewubd.edu",
       "section_id": 77122,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 4,
-      "seats_available": 36,
+      "seats_available": 26,
       "status": "Open",
       "slots": [
         {
@@ -16708,9 +16708,9 @@
       "initial": "SAJIB",
       "email": "anamul.sajib@ewubd.edu",
       "section_id": 77126,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 4,
-      "seats_available": 36,
+      "seats_available": 26,
       "status": "Open",
       "slots": [
         {
@@ -16730,10 +16730,10 @@
       "initial": "REZAUL",
       "email": "mdrezaul.karim@ewubd.edu",
       "section_id": 77129,
-      "seat_capacity": 40,
+      "seat_capacity": 33,
       "seat_taken": 33,
-      "seats_available": 7,
-      "status": "Open",
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "A 09:00 AM - 12:00 PM",
@@ -16752,9 +16752,9 @@
       "initial": "REZAUL",
       "email": "mdrezaul.karim@ewubd.edu",
       "section_id": 77132,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 27,
-      "seats_available": 13,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -16774,9 +16774,9 @@
       "initial": "DMAHK",
       "email": "asif.khan@ewubd.edu",
       "section_id": 77123,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 24,
-      "seats_available": 16,
+      "seats_available": 6,
       "status": "Open",
       "slots": [
         {
@@ -16796,9 +16796,9 @@
       "initial": "DPCS",
       "email": "pintu.shill@ewubd.edu",
       "section_id": 77127,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 17,
-      "seats_available": 23,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -16818,9 +16818,9 @@
       "initial": "MOYAZZEM",
       "email": "moyazzem.hossain@ewubd.edu",
       "section_id": 77130,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 13,
-      "seats_available": 27,
+      "seats_available": 17,
       "status": "Open",
       "slots": [
         {
@@ -16840,9 +16840,9 @@
       "initial": "SAJIB",
       "email": "anamul.sajib@ewubd.edu",
       "section_id": 77124,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 18,
-      "seats_available": 22,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -16862,9 +16862,9 @@
       "initial": "SAH",
       "email": "syed.hossain@ewubd.edu",
       "section_id": 77125,
-      "seat_capacity": 40,
+      "seat_capacity": 30,
       "seat_taken": 18,
-      "seats_available": 22,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -16973,8 +16973,8 @@
       "email": "mohammad.yunus@ewubd.edu",
       "section_id": 75476,
       "seat_capacity": 38,
-      "seat_taken": 27,
-      "seats_available": 11,
+      "seat_taken": 28,
+      "seats_available": 10,
       "status": "Open",
       "slots": [
         {
@@ -17017,8 +17017,8 @@
       "email": "nazmul24@ewubd.edu",
       "section_id": 75478,
       "seat_capacity": 38,
-      "seat_taken": 17,
-      "seats_available": 21,
+      "seat_taken": 18,
+      "seats_available": 20,
       "status": "Open",
       "slots": [
         {
@@ -17039,8 +17039,8 @@
       "email": "nazmul24@ewubd.edu",
       "section_id": 76719,
       "seat_capacity": 38,
-      "seat_taken": 14,
-      "seats_available": 24,
+      "seat_taken": 15,
+      "seats_available": 23,
       "status": "Open",
       "slots": [
         {
@@ -17280,8 +17280,8 @@
       "initial": "CYNTHIA",
       "email": "cynthia.mahzabin@ewubd.edu",
       "section_id": 76383,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 31,
+      "seat_taken": 31,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -17472,8 +17472,8 @@
       "initial": "STO",
       "email": "sumiya.oyshee@ewubd.edu",
       "section_id": 76367,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 31,
+      "seat_taken": 31,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -17517,8 +17517,8 @@
       "email": "lubaba.halim@ewubd.edu",
       "section_id": 76369,
       "seat_capacity": 30,
-      "seat_taken": 11,
-      "seats_available": 19,
+      "seat_taken": 13,
+      "seats_available": 17,
       "status": "Open",
       "slots": [
         {
@@ -17657,8 +17657,8 @@
       "email": "ihuq@ewubd.edu",
       "section_id": 76366,
       "seat_capacity": 30,
-      "seat_taken": 11,
-      "seats_available": 19,
+      "seat_taken": 12,
+      "seats_available": 18,
       "status": "Open",
       "slots": [
         {
@@ -17989,8 +17989,8 @@
       "email": "wilfred.rodrigues@ewubd.edu",
       "section_id": 76428,
       "seat_capacity": 7,
-      "seat_taken": 6,
-      "seats_available": 1,
+      "seat_taken": 5,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -18010,8 +18010,8 @@
       "initial": "WPR",
       "email": "wilfred.rodrigues@ewubd.edu",
       "section_id": 76429,
-      "seat_capacity": 35,
-      "seat_taken": 35,
+      "seat_capacity": 37,
+      "seat_taken": 37,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -18055,9 +18055,9 @@
       "email": "lubaba.halim@ewubd.edu",
       "section_id": 76422,
       "seat_capacity": 6,
-      "seat_taken": 6,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 5,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "TR 08:30 AM - 10:00 AM",
@@ -18146,10 +18146,10 @@
       "initial": "ERP",
       "email": "ehsanur@ewubd.edu",
       "section_id": 76438,
-      "seat_capacity": 33,
-      "seat_taken": 31,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_capacity": 34,
+      "seat_taken": 34,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "R 04:50 PM - 06:20 PM",
@@ -18217,9 +18217,9 @@
       "email": "sanjana.afroze@ewubd.edu",
       "section_id": 76433,
       "seat_capacity": 35,
-      "seat_taken": 34,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 35,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "S 08:30 AM - 10:00 AM",
@@ -18391,9 +18391,9 @@
       "email": "agnes.gomes@ewubd.edu",
       "section_id": 76440,
       "seat_capacity": 40,
-      "seat_taken": 40,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "S 03:10 PM - 04:40 PM",
@@ -18645,8 +18645,8 @@
       "email": "marzana@ewubd.edu",
       "section_id": 76451,
       "seat_capacity": 38,
-      "seat_taken": 29,
-      "seats_available": 9,
+      "seat_taken": 30,
+      "seats_available": 8,
       "status": "Open",
       "slots": [
         {
@@ -18695,11 +18695,11 @@
       "slots": [
         {
           "time": "MW 03:10 PM - 04:40 PM",
-          "room": "AB1-502"
+          "room": "AB2-701"
         }
       ],
       "time_slot_display": "MW 03:10 PM - 04:40 PM",
-      "room_display": "AB1-502"
+      "room_display": "AB2-701"
     },
     {
       "id": "ECO7301-1",
@@ -18843,8 +18843,8 @@
       "email": "pkabbasi@ewubd.edu",
       "section_id": 76460,
       "seat_capacity": 38,
-      "seat_taken": 29,
-      "seats_available": 9,
+      "seat_taken": 30,
+      "seats_available": 8,
       "status": "Open",
       "slots": [
         {
@@ -18961,8 +18961,8 @@
       "email": "sharmin@ewubd.edu",
       "section_id": 76465,
       "seat_capacity": 38,
-      "seat_taken": 30,
-      "seats_available": 8,
+      "seat_taken": 31,
+      "seats_available": 7,
       "status": "Open",
       "slots": [
         {
@@ -19170,8 +19170,8 @@
       "initial": "AKH",
       "email": "abeerkhandker@yahoo.com",
       "section_id": 76474,
-      "seat_capacity": 39,
-      "seat_taken": 39,
+      "seat_capacity": 40,
+      "seat_taken": 40,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -19267,9 +19267,9 @@
       "email": "nazmul24@ewubd.edu",
       "section_id": 76478,
       "seat_capacity": 40,
-      "seat_taken": 39,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 40,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "TR 03:10 PM - 04:40 PM",
@@ -19289,8 +19289,8 @@
       "email": "nazmul24@ewubd.edu",
       "section_id": 76479,
       "seat_capacity": 19,
-      "seat_taken": 18,
-      "seats_available": 1,
+      "seat_taken": 17,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -19311,8 +19311,8 @@
       "email": "",
       "section_id": 76480,
       "seat_capacity": 38,
-      "seat_taken": 35,
-      "seats_available": 3,
+      "seat_taken": 36,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -19332,8 +19332,8 @@
       "initial": "MC",
       "email": "muntasir@ewubd.edu",
       "section_id": 76481,
-      "seat_capacity": 32,
-      "seat_taken": 32,
+      "seat_capacity": 31,
+      "seat_taken": 31,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -19355,9 +19355,9 @@
       "email": "ashikur_rahman@ewubd.edu",
       "section_id": 76482,
       "seat_capacity": 40,
-      "seat_taken": 38,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_taken": 40,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "A 03:20 PM - 06:20 PM",
@@ -19377,8 +19377,8 @@
       "email": "biplab.ewu@ewubd.edu",
       "section_id": 76483,
       "seat_capacity": 38,
-      "seat_taken": 24,
-      "seats_available": 14,
+      "seat_taken": 23,
+      "seats_available": 15,
       "status": "Open",
       "slots": [
         {
@@ -19399,9 +19399,9 @@
       "email": "biplab.ewu@ewubd.edu",
       "section_id": 76484,
       "seat_capacity": 25,
-      "seat_taken": 24,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 25,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "A 12:10 PM - 03:10 PM",
@@ -19487,8 +19487,8 @@
       "email": "ssmunim@ewubd.edu",
       "section_id": 76487,
       "seat_capacity": 38,
-      "seat_taken": 27,
-      "seats_available": 11,
+      "seat_taken": 28,
+      "seats_available": 10,
       "status": "Open",
       "slots": [
         {
@@ -19531,8 +19531,8 @@
       "email": "amir.hussain@ewubd.edu",
       "section_id": 76489,
       "seat_capacity": 38,
-      "seat_taken": 24,
-      "seats_available": 14,
+      "seat_taken": 25,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -19579,9 +19579,9 @@
       "email": "sadman.saber@ewubd.edu",
       "section_id": 76280,
       "seat_capacity": 40,
-      "seat_taken": 40,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "M 01:30 PM - 03:00 PM",
@@ -19633,11 +19633,11 @@
       "slots": [
         {
           "time": "M 08:00 AM - 10:00 AM",
-          "room": "559 (VLSI Lab)"
+          "room": "548 (Electrical Circuit Lab)"
         },
         {
           "time": "M 08:00 AM - 10:00 AM",
-          "room": "548 (Electrical Circuit Lab)"
+          "room": "559 (VLSI Lab)"
         },
         {
           "time": "TR 08:30 AM - 10:00 AM",
@@ -19645,7 +19645,7 @@
         }
       ],
       "time_slot_display": "M 08:00 AM - 10:00 AM \u2022 M 08:00 AM - 10:00 AM \u2022 TR 08:30 AM - 10:00 AM",
-      "room_display": "559 (VLSI Lab), 548 (Electrical Circuit Lab), 338"
+      "room_display": "548 (Electrical Circuit Lab), 559 (VLSI Lab), 338"
     },
     {
       "id": "EEE101-2",
@@ -20563,15 +20563,15 @@
         },
         {
           "time": "W 01:30 PM - 03:30 PM",
-          "room": "529 (C. Lab-1)"
+          "room": "532 (Power Systems Lab)"
         },
         {
           "time": "W 01:30 PM - 03:30 PM",
-          "room": "532 (Power Systems Lab)"
+          "room": "529 (C. Lab-1)"
         }
       ],
       "time_slot_display": "MW 11:50 AM - 01:20 PM \u2022 W 01:30 PM - 03:30 PM \u2022 W 01:30 PM - 03:30 PM",
-      "room_display": "110, 529 (C. Lab-1), 532 (Power Systems Lab)"
+      "room_display": "110, 532 (Power Systems Lab), 529 (C. Lab-1)"
     },
     {
       "id": "EEE305-1",
@@ -21051,8 +21051,8 @@
       "email": "dmmah@ewubd.edu",
       "section_id": 75523,
       "seat_capacity": 30,
-      "seat_taken": 17,
-      "seats_available": 13,
+      "seat_taken": 18,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -21103,8 +21103,8 @@
       "email": "",
       "section_id": 75525,
       "seat_capacity": 30,
-      "seat_taken": 18,
-      "seats_available": 12,
+      "seat_taken": 17,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -21255,8 +21255,8 @@
       "email": "ratil.eee05@gmail.com",
       "section_id": 75530,
       "seat_capacity": 30,
-      "seat_taken": 27,
-      "seats_available": 3,
+      "seat_taken": 28,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -21709,9 +21709,9 @@
       "email": "ekhtekharul.islam@ewubd.edu",
       "section_id": 77147,
       "seat_capacity": 20,
-      "seat_taken": 19,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 20,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "MW 10:10 AM - 11:40 AM",
@@ -22030,16 +22030,12 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "S 04:50 PM - 06:20 PM",
-          "room": "AB1-801"
-        },
-        {
-          "time": "T 04:50 PM - 06:20 PM",
-          "room": "AB1-602"
+          "time": "ST 08:30 AM - 10:00 AM",
+          "room": "AB3-902"
         }
       ],
-      "time_slot_display": "S 04:50 PM - 06:20 PM \u2022 T 04:50 PM - 06:20 PM",
-      "room_display": "AB1-801, AB1-602"
+      "time_slot_display": "ST 08:30 AM - 10:00 AM",
+      "room_display": "AB3-902"
     },
     {
       "id": "ENG099-9",
@@ -22504,12 +22500,12 @@
       "status": "Open",
       "slots": [
         {
-          "time": "ST 08:30 AM - 10:00 AM",
-          "room": "AB3-902"
+          "time": "ST 11:50 AM - 01:20 PM",
+          "room": "AB4-402"
         }
       ],
-      "time_slot_display": "ST 08:30 AM - 10:00 AM",
-      "room_display": "AB3-902"
+      "time_slot_display": "ST 11:50 AM - 01:20 PM",
+      "room_display": "AB4-402"
     },
     {
       "id": "ENG7100-20",
@@ -22736,6 +22732,28 @@
       ],
       "time_slot_display": "R 01:30 PM - 03:00 PM \u2022 S 01:30 PM - 03:00 PM",
       "room_display": "AB4-402, AB4-1002"
+    },
+    {
+      "id": "ENG7100-29",
+      "course_code": "ENG7100",
+      "section": 29,
+      "department": "Department of English",
+      "faculty_name": "TBA",
+      "initial": "TBA",
+      "email": "",
+      "section_id": null,
+      "seat_capacity": 0,
+      "seat_taken": 0,
+      "seats_available": 0,
+      "status": "Closed",
+      "slots": [
+        {
+          "time": "T 08:30 AM - 10:00 AM",
+          "room": "359"
+        }
+      ],
+      "time_slot_display": "T 08:30 AM - 10:00 AM",
+      "room_display": "359"
     },
     {
       "id": "ENG7101-1",
@@ -23100,10 +23118,10 @@
       "initial": "PDS",
       "email": "prokriti.srishti@ewubd.edu",
       "section_id": 76136,
-      "seat_capacity": 38,
-      "seat_taken": 38,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_capacity": 40,
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "TR 11:50 AM - 01:20 PM",
@@ -23313,11 +23331,11 @@
       "slots": [
         {
           "time": "ST 11:50 AM - 01:20 PM",
-          "room": "AB4-402"
+          "room": "Field Work"
         }
       ],
       "time_slot_display": "ST 11:50 AM - 01:20 PM",
-      "room_display": "AB4-402"
+      "room_display": "Field Work"
     },
     {
       "id": "ENG7101-26",
@@ -23439,8 +23457,8 @@
       "email": "Ziaul.Karim@ewubd.edu",
       "section_id": 76115,
       "seat_capacity": 38,
-      "seat_taken": 28,
-      "seats_available": 10,
+      "seat_taken": 29,
+      "seats_available": 9,
       "status": "Open",
       "slots": [
         {
@@ -23927,8 +23945,8 @@
       "email": "shahid.adnan@ewubd.edu",
       "section_id": 76187,
       "seat_capacity": 35,
-      "seat_taken": 27,
-      "seats_available": 8,
+      "seat_taken": 28,
+      "seats_available": 7,
       "status": "Open",
       "slots": [
         {
@@ -24147,8 +24165,8 @@
       "email": "",
       "section_id": 76173,
       "seat_capacity": 35,
-      "seat_taken": 9,
-      "seats_available": 26,
+      "seat_taken": 11,
+      "seats_available": 24,
       "status": "Open",
       "slots": [
         {
@@ -24199,8 +24217,8 @@
       "email": "faheia.islam@ewubd.edu",
       "section_id": 76175,
       "seat_capacity": 35,
-      "seat_taken": 32,
-      "seats_available": 3,
+      "seat_taken": 33,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -24221,8 +24239,8 @@
       "email": "mtanvir.ahsan@ewubd.edu",
       "section_id": 76164,
       "seat_capacity": 35,
-      "seat_taken": 10,
-      "seats_available": 25,
+      "seat_taken": 12,
+      "seats_available": 23,
       "status": "Open",
       "slots": [
         {
@@ -24533,9 +24551,9 @@
       "email": "tanvir.khan@ewubd.edu",
       "section_id": 76154,
       "seat_capacity": 35,
-      "seat_taken": 35,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 34,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "ST 08:30 AM - 10:00 AM",
@@ -26247,8 +26265,8 @@
       "email": "shantiewu@ewubd.edu",
       "section_id": 77211,
       "seat_capacity": 38,
-      "seat_taken": 25,
-      "seats_available": 13,
+      "seat_taken": 26,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -26964,16 +26982,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "R 08:30 AM - 10:00 AM",
-          "room": "AB3-702"
-        },
-        {
           "time": "S 08:30 AM - 10:00 AM",
           "room": "AB3-601"
+        },
+        {
+          "time": "R 08:30 AM - 10:00 AM",
+          "room": "AB3-702"
         }
       ],
-      "time_slot_display": "R 08:30 AM - 10:00 AM \u2022 S 08:30 AM - 10:00 AM",
-      "room_display": "AB3-702, AB3-601"
+      "time_slot_display": "S 08:30 AM - 10:00 AM \u2022 R 08:30 AM - 10:00 AM",
+      "room_display": "AB3-601, AB3-702"
     },
     {
       "id": "ESR7101-5",
@@ -28190,10 +28208,10 @@
       "initial": "MNS",
       "email": "mahnoor@ewubd.edu",
       "section_id": 75584,
-      "seat_capacity": 37,
-      "seat_taken": 32,
-      "seats_available": 5,
-      "status": "Open",
+      "seat_capacity": 38,
+      "seat_taken": 38,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "MW 03:10 PM - 04:40 PM",
@@ -28573,8 +28591,8 @@
       "email": "naharin@ewubd.edu",
       "section_id": 75600,
       "seat_capacity": 38,
-      "seat_taken": 18,
-      "seats_available": 20,
+      "seat_taken": 17,
+      "seats_available": 21,
       "status": "Open",
       "slots": [
         {
@@ -28709,9 +28727,9 @@
       "email": "farvez.mosharrof@ewubd.edu",
       "section_id": 76878,
       "seat_capacity": 36,
-      "seat_taken": 35,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 36,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "SR 03:10 PM - 04:40 PM",
@@ -28941,8 +28959,8 @@
       "email": "rafiqul.matin@ewubd.edu",
       "section_id": 76892,
       "seat_capacity": 39,
-      "seat_taken": 25,
-      "seats_available": 14,
+      "seat_taken": 27,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -29419,8 +29437,8 @@
       "email": "",
       "section_id": 76909,
       "seat_capacity": 30,
-      "seat_taken": 19,
-      "seats_available": 11,
+      "seat_taken": 20,
+      "seats_available": 10,
       "status": "Open",
       "slots": [
         {
@@ -30143,9 +30161,9 @@
       "email": "sunewu@ewubd.edu",
       "section_id": 75602,
       "seat_capacity": 30,
-      "seat_taken": 29,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 30,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "TR 11:50 AM - 01:20 PM",
@@ -30495,9 +30513,9 @@
       "email": "md.rakibul@ewubd.edu",
       "section_id": 75616,
       "seat_capacity": 40,
-      "seat_taken": 40,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "ST 03:10 PM - 04:40 PM",
@@ -30517,9 +30535,9 @@
       "email": "md.rakibul@ewubd.edu",
       "section_id": 75617,
       "seat_capacity": 40,
-      "seat_taken": 38,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_taken": 40,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "ST 04:50 PM - 06:20 PM",
@@ -30539,17 +30557,17 @@
       "email": "",
       "section_id": 75618,
       "seat_capacity": 40,
-      "seat_taken": 28,
-      "seats_available": 12,
+      "seat_taken": 29,
+      "seats_available": 11,
       "status": "Open",
       "slots": [
         {
-          "time": "F 10:10 AM - 11:40 AM",
-          "room": "212"
+          "time": "F 08:00 AM - 10:00 AM",
+          "room": "430 (GEB Research Lab 1)"
         }
       ],
-      "time_slot_display": "F 10:10 AM - 11:40 AM",
-      "room_display": "212"
+      "time_slot_display": "F 08:00 AM - 10:00 AM",
+      "room_display": "430 (GEB Research Lab 1)"
     },
     {
       "id": "GEB7101-1",
@@ -30714,8 +30732,8 @@
       "initial": "RFM",
       "email": "roushney@ewubd.edu",
       "section_id": 76674,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 32,
+      "seat_taken": 32,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -30741,8 +30759,8 @@
       "email": "roushney@ewubd.edu",
       "section_id": 76675,
       "seat_capacity": 30,
-      "seat_taken": 25,
-      "seats_available": 5,
+      "seat_taken": 26,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -30766,10 +30784,10 @@
       "initial": "RFM",
       "email": "roushney@ewubd.edu",
       "section_id": 76676,
-      "seat_capacity": 30,
+      "seat_capacity": 32,
       "seat_taken": 30,
-      "seats_available": 0,
-      "status": "Full",
+      "seats_available": 2,
+      "status": "Open",
       "slots": [
         {
           "time": "M 01:30 PM - 03:30 PM",
@@ -30819,8 +30837,8 @@
       "email": "lana.ahmed@ewubd.edu",
       "section_id": 76678,
       "seat_capacity": 40,
-      "seat_taken": 35,
-      "seats_available": 5,
+      "seat_taken": 36,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -30885,9 +30903,9 @@
       "email": "lana.ahmed@ewubd.edu",
       "section_id": 76681,
       "seat_capacity": 40,
-      "seat_taken": 40,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "MW 11:50 AM - 01:20 PM",
@@ -30950,10 +30968,10 @@
       "initial": "DABT",
       "email": "afsana.toma@ewubd.edu",
       "section_id": 76684,
-      "seat_capacity": 30,
+      "seat_capacity": 32,
       "seat_taken": 30,
-      "seats_available": 0,
-      "status": "Full",
+      "seats_available": 2,
+      "status": "Open",
       "slots": [
         {
           "time": "ST 08:30 AM - 10:00 AM",
@@ -30976,8 +30994,8 @@
       "initial": "DABT",
       "email": "afsana.toma@ewubd.edu",
       "section_id": 76685,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 32,
+      "seat_taken": 32,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -31002,10 +31020,10 @@
       "initial": "DABT",
       "email": "afsana.toma@ewubd.edu",
       "section_id": 76686,
-      "seat_capacity": 30,
-      "seat_taken": 30,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_capacity": 32,
+      "seat_taken": 31,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "T 01:30 PM - 03:30 PM",
@@ -31056,16 +31074,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "T 04:50 PM - 06:20 PM",
-          "room": "AB1-401"
-        },
-        {
           "time": "R 04:50 PM - 06:20 PM",
           "room": "AB1-101"
+        },
+        {
+          "time": "T 04:50 PM - 06:20 PM",
+          "room": "AB1-401"
         }
       ],
-      "time_slot_display": "T 04:50 PM - 06:20 PM \u2022 R 04:50 PM - 06:20 PM",
-      "room_display": "AB1-401, AB1-101"
+      "time_slot_display": "R 04:50 PM - 06:20 PM \u2022 T 04:50 PM - 06:20 PM",
+      "room_display": "AB1-101, AB1-401"
     },
     {
       "id": "GEB7203-3",
@@ -31165,8 +31183,8 @@
       "email": "tariqur.rahman@ewubd.edu",
       "section_id": 76693,
       "seat_capacity": 30,
-      "seat_taken": 17,
-      "seats_available": 13,
+      "seat_taken": 18,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -31269,8 +31287,8 @@
       "email": "zfarzana@ewubd.edu",
       "section_id": 76697,
       "seat_capacity": 40,
-      "seat_taken": 33,
-      "seats_available": 7,
+      "seat_taken": 34,
+      "seats_available": 6,
       "status": "Open",
       "slots": [
         {
@@ -31369,8 +31387,8 @@
       "email": "sunewu@ewubd.edu",
       "section_id": 76701,
       "seat_capacity": 30,
-      "seat_taken": 23,
-      "seats_available": 7,
+      "seat_taken": 24,
+      "seats_available": 6,
       "status": "Open",
       "slots": [
         {
@@ -31378,11 +31396,11 @@
           "room": "111"
         },
         {
-          "time": "S 10:10 AM - 12:10 PM",
+          "time": "F 01:00 PM - 02:30 PM",
           "room": "804 (GEB Lab-1)"
         }
       ],
-      "time_slot_display": "MW 11:50 AM - 01:20 PM \u2022 S 10:10 AM - 12:10 PM",
+      "time_slot_display": "MW 11:50 AM - 01:20 PM \u2022 F 01:00 PM - 02:30 PM",
       "room_display": "111, 804 (GEB Lab-1)"
     },
     {
@@ -31472,8 +31490,8 @@
       "initial": "DMRI",
       "email": "riazul.islam@ewubd.edu",
       "section_id": 76705,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 32,
+      "seat_taken": 32,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -31551,8 +31569,8 @@
       "email": "riazul.islam@ewubd.edu",
       "section_id": 76708,
       "seat_capacity": 40,
-      "seat_taken": 21,
-      "seats_available": 19,
+      "seat_taken": 22,
+      "seats_available": 18,
       "status": "Open",
       "slots": [
         {
@@ -31595,8 +31613,8 @@
       "email": "taibur.rahman@ewubd.edu",
       "section_id": 76710,
       "seat_capacity": 40,
-      "seat_taken": 34,
-      "seats_available": 6,
+      "seat_taken": 36,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -31643,8 +31661,8 @@
       "email": "",
       "section_id": 76712,
       "seat_capacity": 40,
-      "seat_taken": 19,
-      "seats_available": 21,
+      "seat_taken": 21,
+      "seats_available": 19,
       "status": "Open",
       "slots": [
         {
@@ -31665,8 +31683,8 @@
       "email": "tariqur.rahman@ewubd.edu",
       "section_id": 76713,
       "seat_capacity": 40,
-      "seat_taken": 18,
-      "seats_available": 22,
+      "seat_taken": 20,
+      "seats_available": 20,
       "status": "Open",
       "slots": [
         {
@@ -31709,9 +31727,9 @@
       "email": "nusrat.antu@ewubd.edu",
       "section_id": 76715,
       "seat_capacity": 40,
-      "seat_taken": 39,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 40,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "ST 03:10 PM - 04:40 PM",
@@ -32036,8 +32054,8 @@
       "initial": "KNH",
       "email": "nur.hossain@ewubd.edu",
       "section_id": 76332,
-      "seat_capacity": 36,
-      "seat_taken": 36,
+      "seat_capacity": 37,
+      "seat_taken": 37,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -32058,8 +32076,8 @@
       "initial": "KNH",
       "email": "nur.hossain@ewubd.edu",
       "section_id": 76333,
-      "seat_capacity": 35,
-      "seat_taken": 35,
+      "seat_capacity": 37,
+      "seat_taken": 37,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -32151,8 +32169,8 @@
       "email": "jamiun.naher@ewubd.edu",
       "section_id": 76337,
       "seat_capacity": 40,
-      "seat_taken": 35,
-      "seats_available": 5,
+      "seat_taken": 37,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -32173,8 +32191,8 @@
       "email": "jakia.rahman@ewubd.edu",
       "section_id": 76338,
       "seat_capacity": 40,
-      "seat_taken": 35,
-      "seats_available": 5,
+      "seat_taken": 36,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -32194,8 +32212,8 @@
       "initial": "MSML",
       "email": "shaheen.mollah@ewubd.edu",
       "section_id": 76339,
-      "seat_capacity": 35,
-      "seat_taken": 35,
+      "seat_capacity": 36,
+      "seat_taken": 36,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -32360,8 +32378,8 @@
       "initial": "EH",
       "email": "eashanul.haque@ewubd.edu",
       "section_id": 76492,
-      "seat_capacity": 39,
-      "seat_taken": 39,
+      "seat_capacity": 40,
+      "seat_taken": 40,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -32479,21 +32497,21 @@
       "email": "",
       "section_id": 76497,
       "seat_capacity": 35,
-      "seat_taken": 34,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 35,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
-        {
-          "time": "M 04:50 PM - 06:20 PM",
-          "room": "AB1-202"
-        },
         {
           "time": "W 04:50 PM - 06:20 PM",
           "room": "429"
+        },
+        {
+          "time": "M 04:50 PM - 06:20 PM",
+          "room": "AB1-202"
         }
       ],
-      "time_slot_display": "M 04:50 PM - 06:20 PM \u2022 W 04:50 PM - 06:20 PM",
-      "room_display": "AB1-202, 429"
+      "time_slot_display": "W 04:50 PM - 06:20 PM \u2022 M 04:50 PM - 06:20 PM",
+      "room_display": "429, AB1-202"
     },
     {
       "id": "GEN7213-1",
@@ -32510,16 +32528,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 03:10 PM - 04:40 PM",
-          "room": "Field Work"
-        },
-        {
           "time": "M 03:10 PM - 04:40 PM",
           "room": "FUB-103"
+        },
+        {
+          "time": "W 03:10 PM - 04:40 PM",
+          "room": "Field Work"
         }
       ],
-      "time_slot_display": "W 03:10 PM - 04:40 PM \u2022 M 03:10 PM - 04:40 PM",
-      "room_display": "Field Work, FUB-103"
+      "time_slot_display": "M 03:10 PM - 04:40 PM \u2022 W 03:10 PM - 04:40 PM",
+      "room_display": "FUB-103, Field Work"
     },
     {
       "id": "GEN7214-1",
@@ -33229,8 +33247,8 @@
       "email": "nishat.bini@ewubd.edu",
       "section_id": 76308,
       "seat_capacity": 40,
-      "seat_taken": 30,
-      "seats_available": 10,
+      "seat_taken": 33,
+      "seats_available": 7,
       "status": "Open",
       "slots": [
         {
@@ -33471,8 +33489,8 @@
       "email": "",
       "section_id": 76295,
       "seat_capacity": 25,
-      "seat_taken": 14,
-      "seats_available": 11,
+      "seat_taken": 15,
+      "seats_available": 10,
       "status": "Open",
       "slots": [
         {
@@ -34207,8 +34225,8 @@
       "email": "silvia@ewubd.edu",
       "section_id": 75639,
       "seat_capacity": 32,
-      "seat_taken": 20,
-      "seats_available": 12,
+      "seat_taken": 21,
+      "seats_available": 11,
       "status": "Open",
       "slots": [
         {
@@ -34325,8 +34343,8 @@
       "email": "rua@ewubd.edu",
       "section_id": 75644,
       "seat_capacity": 33,
-      "seat_taken": 30,
-      "seats_available": 3,
+      "seat_taken": 32,
+      "seats_available": 1,
       "status": "Open",
       "slots": [
         {
@@ -35235,8 +35253,8 @@
       "email": "antuchowdhury56@gmail.com",
       "section_id": 75969,
       "seat_capacity": 35,
-      "seat_taken": 20,
-      "seats_available": 15,
+      "seat_taken": 21,
+      "seats_available": 14,
       "status": "Open",
       "slots": [
         {
@@ -35937,8 +35955,8 @@
       "email": "mdnazmul.hasan@ewubd.edu",
       "section_id": 76032,
       "seat_capacity": 38,
-      "seat_taken": 32,
-      "seats_available": 6,
+      "seat_taken": 33,
+      "seats_available": 5,
       "status": "Open",
       "slots": [
         {
@@ -36032,8 +36050,8 @@
       "initial": "ARSN",
       "email": "arsumon@ewubd.edu",
       "section_id": 76035,
-      "seat_capacity": 39,
-      "seat_taken": 39,
+      "seat_capacity": 40,
+      "seat_taken": 40,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -36054,8 +36072,8 @@
       "initial": "RRN",
       "email": "shithi@ewubd.edu",
       "section_id": 76036,
-      "seat_capacity": 38,
-      "seat_taken": 38,
+      "seat_capacity": 39,
+      "seat_taken": 39,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -36143,9 +36161,9 @@
       "email": "rezwana.raisa@ewubd.edu",
       "section_id": 76040,
       "seat_capacity": 38,
-      "seat_taken": 37,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 38,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "SR 01:30 PM - 03:00 PM",
@@ -36187,8 +36205,8 @@
       "email": "h.elahi@ewubd.edu",
       "section_id": 76042,
       "seat_capacity": 38,
-      "seat_taken": 18,
-      "seats_available": 20,
+      "seat_taken": 19,
+      "seats_available": 19,
       "status": "Open",
       "slots": [
         {
@@ -36231,8 +36249,8 @@
       "email": "md.zaman@ewubd.edu",
       "section_id": 76044,
       "seat_capacity": 38,
-      "seat_taken": 23,
-      "seats_available": 15,
+      "seat_taken": 25,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -36441,8 +36459,8 @@
       "email": "",
       "section_id": 76053,
       "seat_capacity": 38,
-      "seat_taken": 27,
-      "seats_available": 11,
+      "seat_taken": 28,
+      "seats_available": 10,
       "status": "Open",
       "slots": [
         {
@@ -36523,8 +36541,8 @@
       "email": "h.elahi@ewubd.edu",
       "section_id": 76062,
       "seat_capacity": 30,
-      "seat_taken": 16,
-      "seats_available": 14,
+      "seat_taken": 17,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -36627,8 +36645,8 @@
       "email": "saiful.alam@ewubd.edu",
       "section_id": 76056,
       "seat_capacity": 38,
-      "seat_taken": 19,
-      "seats_available": 19,
+      "seat_taken": 20,
+      "seats_available": 18,
       "status": "Open",
       "slots": [
         {
@@ -36649,9 +36667,9 @@
       "email": "rezwana.raisa@ewubd.edu",
       "section_id": 76057,
       "seat_capacity": 38,
-      "seat_taken": 38,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 37,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "TR 10:10 AM - 11:40 AM",
@@ -37194,16 +37212,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "S 08:30 AM - 10:00 AM",
-          "room": "359"
-        },
-        {
           "time": "R 08:30 AM - 10:00 AM",
           "room": "FUB-702"
+        },
+        {
+          "time": "S 08:30 AM - 10:00 AM",
+          "room": "359"
         }
       ],
-      "time_slot_display": "S 08:30 AM - 10:00 AM \u2022 R 08:30 AM - 10:00 AM",
-      "room_display": "359, FUB-702"
+      "time_slot_display": "R 08:30 AM - 10:00 AM \u2022 S 08:30 AM - 10:00 AM",
+      "room_display": "FUB-702, 359"
     },
     {
       "id": "ITB7301-5",
@@ -40729,8 +40747,8 @@
       "email": "",
       "section_id": 75695,
       "seat_capacity": 38,
-      "seat_taken": 12,
-      "seats_available": 26,
+      "seat_taken": 13,
+      "seats_available": 25,
       "status": "Open",
       "slots": [
         {
@@ -41340,16 +41358,12 @@
       "status": "Full",
       "slots": [
         {
-          "time": "R 01:30 PM - 03:00 PM",
-          "room": "FUB-604"
-        },
-        {
-          "time": "S 01:30 PM - 03:00 PM",
-          "room": "FUB-602"
+          "time": "SR 01:30 PM - 03:00 PM",
+          "room": "AB1-801"
         }
       ],
-      "time_slot_display": "R 01:30 PM - 03:00 PM \u2022 S 01:30 PM - 03:00 PM",
-      "room_display": "FUB-604, FUB-602"
+      "time_slot_display": "SR 01:30 PM - 03:00 PM",
+      "room_display": "AB1-801"
     },
     {
       "id": "MAT205-9",
@@ -41483,8 +41497,8 @@
       "email": "",
       "section_id": 75728,
       "seat_capacity": 38,
-      "seat_taken": 33,
-      "seats_available": 5,
+      "seat_taken": 34,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -41887,11 +41901,11 @@
       "slots": [
         {
           "time": "MW 08:30 AM - 10:00 AM",
-          "room": "AB1-702"
+          "room": "FUB-303"
         }
       ],
       "time_slot_display": "MW 08:30 AM - 10:00 AM",
-      "room_display": "AB1-702"
+      "room_display": "FUB-303"
     },
     {
       "id": "MAT7100-9",
@@ -41913,11 +41927,11 @@
         },
         {
           "time": "R 01:30 PM - 03:00 PM",
-          "room": "AB3-302"
+          "room": "212"
         }
       ],
       "time_slot_display": "T 01:30 PM - 03:00 PM \u2022 R 01:30 PM - 03:00 PM",
-      "room_display": "AB1-202, AB3-302"
+      "room_display": "AB1-202, 212"
     },
     {
       "id": "MAT7101-23",
@@ -42292,8 +42306,8 @@
       "initial": "TMNA",
       "email": "tamanna.abdullah@ewubd.edu",
       "section_id": 76509,
-      "seat_capacity": 38,
-      "seat_taken": 38,
+      "seat_capacity": 39,
+      "seat_taken": 39,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -42583,8 +42597,8 @@
       "email": "sanjana.afroze@ewubd.edu",
       "section_id": 76522,
       "seat_capacity": 38,
-      "seat_taken": 21,
-      "seats_available": 17,
+      "seat_taken": 22,
+      "seats_available": 16,
       "status": "Open",
       "slots": [
         {
@@ -42719,8 +42733,8 @@
       "email": "sis@ewubd.edu",
       "section_id": 76021,
       "seat_capacity": 38,
-      "seat_taken": 21,
-      "seats_available": 17,
+      "seat_taken": 23,
+      "seats_available": 15,
       "status": "Open",
       "slots": [
         {
@@ -42833,8 +42847,8 @@
       "email": "sis@ewubd.edu",
       "section_id": 76024,
       "seat_capacity": 38,
-      "seat_taken": 7,
-      "seats_available": 31,
+      "seat_taken": 8,
+      "seats_available": 30,
       "status": "Open",
       "slots": [
         {
@@ -42904,12 +42918,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "SR 01:30 PM - 03:00 PM",
-          "room": "AB1-801"
+          "time": "R 01:30 PM - 03:00 PM",
+          "room": "FUB-604"
+        },
+        {
+          "time": "S 01:30 PM - 03:00 PM",
+          "room": "FUB-602"
         }
       ],
-      "time_slot_display": "SR 01:30 PM - 03:00 PM",
-      "room_display": "AB1-801"
+      "time_slot_display": "R 01:30 PM - 03:00 PM \u2022 S 01:30 PM - 03:00 PM",
+      "room_display": "FUB-604, FUB-602"
     },
     {
       "id": "MATH499A-1",
@@ -42921,8 +42939,8 @@
       "email": "",
       "section_id": 77231,
       "seat_capacity": 20,
-      "seat_taken": 3,
-      "seats_available": 17,
+      "seat_taken": 6,
+      "seats_available": 14,
       "status": "Open",
       "slots": [
         {
@@ -43251,8 +43269,8 @@
       "email": "zobaidul.kabir@ewubd.edu",
       "section_id": 75738,
       "seat_capacity": 38,
-      "seat_taken": 9,
-      "seats_available": 29,
+      "seat_taken": 10,
+      "seats_available": 28,
       "status": "Open",
       "slots": [
         {
@@ -43835,8 +43853,8 @@
       "email": "mdariful.islam@ewubd.edu",
       "section_id": 75763,
       "seat_capacity": 37,
-      "seat_taken": 30,
-      "seats_available": 7,
+      "seat_taken": 31,
+      "seats_available": 6,
       "status": "Open",
       "slots": [
         {
@@ -44233,9 +44251,9 @@
       "email": "m.rahman@ewubd.edu",
       "section_id": 76978,
       "seat_capacity": 36,
-      "seat_taken": 34,
-      "seats_available": 2,
-      "status": "Open",
+      "seat_taken": 36,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "MW 04:50 PM - 06:20 PM",
@@ -44505,8 +44523,8 @@
       "email": "",
       "section_id": 76987,
       "seat_capacity": 33,
-      "seat_taken": 24,
-      "seats_available": 9,
+      "seat_taken": 25,
+      "seats_available": 8,
       "status": "Open",
       "slots": [
         {
@@ -45309,8 +45327,8 @@
       "email": "nipa.mis@du.ac.bd",
       "section_id": 75792,
       "seat_capacity": 14,
-      "seat_taken": 10,
-      "seats_available": 4,
+      "seat_taken": 11,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -45509,8 +45527,8 @@
       "email": "esha_bushra@ewubd.edu",
       "section_id": 75796,
       "seat_capacity": 30,
-      "seat_taken": 26,
-      "seats_available": 4,
+      "seat_taken": 27,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -45587,9 +45605,9 @@
       "email": "tasnima.jarin@ewubd.edu",
       "section_id": 75799,
       "seat_capacity": 31,
-      "seat_taken": 30,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 31,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "S 04:50 PM - 06:20 PM",
@@ -46190,8 +46208,8 @@
       "initial": "ANMDS",
       "email": "abu.saif@ewubd.edu",
       "section_id": 77013,
-      "seat_capacity": 25,
-      "seat_taken": 25,
+      "seat_capacity": 26,
+      "seat_taken": 26,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -46213,9 +46231,9 @@
       "email": "abu.saif@ewubd.edu",
       "section_id": 77014,
       "seat_capacity": 25,
-      "seat_taken": 24,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 25,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "SR 04:50 PM - 06:20 PM",
@@ -47764,8 +47782,8 @@
       "initial": "MFF",
       "email": "farhan@ewubd.edu",
       "section_id": 75851,
-      "seat_capacity": 30,
-      "seat_taken": 30,
+      "seat_capacity": 31,
+      "seat_taken": 31,
       "seats_available": 0,
       "status": "Full",
       "slots": [
@@ -47945,8 +47963,8 @@
       "email": "mahmudul.fouji@ewubd.edu",
       "section_id": 75859,
       "seat_capacity": 38,
-      "seat_taken": 32,
-      "seats_available": 6,
+      "seat_taken": 34,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -48383,9 +48401,9 @@
       "email": "moktar.ali@ewubd.edu",
       "section_id": 77056,
       "seat_capacity": 39,
-      "seat_taken": 38,
-      "seats_available": 1,
-      "status": "Open",
+      "seat_taken": 39,
+      "seats_available": 0,
+      "status": "Full",
       "slots": [
         {
           "time": "TR 03:10 PM - 04:40 PM",
@@ -48405,8 +48423,8 @@
       "email": "moktar.ali@ewubd.edu",
       "section_id": 77057,
       "seat_capacity": 40,
-      "seat_taken": 24,
-      "seats_available": 16,
+      "seat_taken": 28,
+      "seats_available": 12,
       "status": "Open",
       "slots": [
         {
@@ -48735,8 +48753,8 @@
       "email": "naima.zia@ewubd.edu",
       "section_id": 77071,
       "seat_capacity": 35,
-      "seat_taken": 31,
-      "seats_available": 4,
+      "seat_taken": 32,
+      "seats_available": 3,
       "status": "Open",
       "slots": [
         {
@@ -49424,16 +49442,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "S 10:10 AM - 11:25 AM",
-          "room": "333 (Allocated for Pharmacy)"
-        },
-        {
           "time": "T 10:10 AM - 11:25 AM",
           "room": "334 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 10:10 AM - 11:25 AM",
+          "room": "333 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 T 10:10 AM - 11:25 AM",
-      "room_display": "333 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
+      "time_slot_display": "T 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
+      "room_display": "334 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM101-2",
@@ -49904,16 +49922,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 01:00 PM - 02:15 PM",
-          "room": "331 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 01:00 PM - 02:15 PM",
           "room": "332 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 01:00 PM - 02:15 PM",
+          "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
-      "room_display": "331 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
+      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 W 01:00 PM - 02:15 PM",
+      "room_display": "332 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM201-3",
@@ -50066,16 +50084,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "M 01:00 PM - 02:15 PM",
-          "room": "333 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 01:00 PM - 02:15 PM",
           "room": "332 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "M 01:00 PM - 02:15 PM",
+          "room": "333 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 01:00 PM - 02:15 PM \u2022 W 01:00 PM - 02:15 PM",
-      "room_display": "333 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
+      "time_slot_display": "W 01:00 PM - 02:15 PM \u2022 M 01:00 PM - 02:15 PM",
+      "room_display": "332 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM202-2",
@@ -50196,16 +50214,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 01:00 PM - 02:15 PM",
-          "room": "337 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 01:00 PM - 02:15 PM",
           "room": "335 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 01:00 PM - 02:15 PM",
+          "room": "337 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 01:00 PM - 02:15 PM \u2022 M 01:00 PM - 02:15 PM",
-      "room_display": "337 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
+      "time_slot_display": "M 01:00 PM - 02:15 PM \u2022 W 01:00 PM - 02:15 PM",
+      "room_display": "335 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM203-L-1",
@@ -50974,15 +50992,15 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "T 10:10 AM - 11:25 AM",
+          "time": "R 10:10 AM - 11:25 AM",
           "room": "FUB-201 (Allocated for Pharmacy)"
         },
         {
-          "time": "R 10:10 AM - 11:25 AM",
+          "time": "T 10:10 AM - 11:25 AM",
           "room": "FUB-201 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 10:10 AM - 11:25 AM \u2022 R 10:10 AM - 11:25 AM",
+      "time_slot_display": "R 10:10 AM - 11:25 AM \u2022 T 10:10 AM - 11:25 AM",
       "room_display": "FUB-201 (Allocated for Pharmacy)"
     },
     {
@@ -51188,16 +51206,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "R 03:50 PM - 05:05 PM",
-          "room": "335 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 03:50 PM - 05:05 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 03:50 PM - 05:05 PM",
+          "room": "335 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 03:50 PM - 05:05 PM \u2022 M 03:50 PM - 05:05 PM",
-      "room_display": "335 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "M 03:50 PM - 05:05 PM \u2022 R 03:50 PM - 05:05 PM",
+      "room_display": "337 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM209-3",
@@ -51214,16 +51232,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "S 08:45 AM - 10:00 AM",
-          "room": "334 (Allocated for Pharmacy)"
-        },
-        {
           "time": "R 08:45 AM - 10:00 AM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 08:45 AM - 10:00 AM",
+          "room": "334 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 08:45 AM - 10:00 AM \u2022 R 08:45 AM - 10:00 AM",
-      "room_display": "334 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "R 08:45 AM - 10:00 AM \u2022 S 08:45 AM - 10:00 AM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM210-1",
@@ -51240,16 +51258,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "T 11:35 AM - 12:50 PM",
-          "room": "333 (Allocated for Pharmacy)"
-        },
-        {
           "time": "R 11:35 AM - 12:50 PM",
           "room": "335 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "T 11:35 AM - 12:50 PM",
+          "room": "333 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 11:35 AM - 12:50 PM \u2022 R 11:35 AM - 12:50 PM",
-      "room_display": "333 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
+      "time_slot_display": "R 11:35 AM - 12:50 PM \u2022 T 11:35 AM - 12:50 PM",
+      "room_display": "335 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM210-2",
@@ -51714,16 +51732,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 10:10 AM - 11:25 AM",
-          "room": "333 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 10:10 AM - 11:25 AM",
           "room": "334 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 10:10 AM - 11:25 AM",
+          "room": "333 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
-      "room_display": "333 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
+      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 W 10:10 AM - 11:25 AM",
+      "room_display": "334 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM304-1",
@@ -51906,15 +51924,15 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "T 01:00 PM - 02:15 PM",
+          "time": "S 01:00 PM - 02:15 PM",
           "room": "331 (Allocated for Pharmacy)"
         },
         {
-          "time": "S 01:00 PM - 02:15 PM",
+          "time": "T 01:00 PM - 02:15 PM",
           "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
+      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 T 01:00 PM - 02:15 PM",
       "room_display": "331 (Allocated for Pharmacy)"
     },
     {
@@ -52072,16 +52090,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "S 01:00 PM - 02:15 PM",
-          "room": "FUB-201 (Allocated for Pharmacy)"
-        },
-        {
           "time": "T 01:00 PM - 02:15 PM",
           "room": "335 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 01:00 PM - 02:15 PM",
+          "room": "FUB-201 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 T 01:00 PM - 02:15 PM",
-      "room_display": "FUB-201 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
+      "time_slot_display": "T 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
+      "room_display": "335 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM306-L-1",
@@ -52212,16 +52230,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "M 03:50 PM - 05:05 PM",
-          "room": "335 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 03:50 PM - 05:05 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "M 03:50 PM - 05:05 PM",
+          "room": "335 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 03:50 PM - 05:05 PM \u2022 W 03:50 PM - 05:05 PM",
-      "room_display": "335 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "W 03:50 PM - 05:05 PM \u2022 M 03:50 PM - 05:05 PM",
+      "room_display": "337 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM308-1",
@@ -52238,16 +52256,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 03:50 PM - 05:05 PM",
-          "room": "FUB-202 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 03:50 PM - 05:05 PM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 03:50 PM - 05:05 PM",
+          "room": "FUB-202 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 03:50 PM - 05:05 PM \u2022 M 03:50 PM - 05:05 PM",
-      "room_display": "FUB-202 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "M 03:50 PM - 05:05 PM \u2022 W 03:50 PM - 05:05 PM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), FUB-202 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM308-2",
@@ -52264,16 +52282,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "M 02:25 PM - 03:40 PM",
-          "room": "FUB-201 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 02:25 PM - 03:40 PM",
           "room": "FUB-202 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "M 02:25 PM - 03:40 PM",
+          "room": "FUB-201 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 02:25 PM - 03:40 PM \u2022 W 02:25 PM - 03:40 PM",
-      "room_display": "FUB-201 (Allocated for Pharmacy), FUB-202 (Allocated for Pharmacy)"
+      "time_slot_display": "W 02:25 PM - 03:40 PM \u2022 M 02:25 PM - 03:40 PM",
+      "room_display": "FUB-202 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM308-L-2",
@@ -52404,16 +52422,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "R 03:50 PM - 05:05 PM",
-          "room": "337 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 03:50 PM - 05:05 PM",
           "room": "333 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 03:50 PM - 05:05 PM",
+          "room": "337 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 03:50 PM - 05:05 PM \u2022 S 03:50 PM - 05:05 PM",
-      "room_display": "337 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
+      "time_slot_display": "S 03:50 PM - 05:05 PM \u2022 R 03:50 PM - 05:05 PM",
+      "room_display": "333 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM309-L-1",
@@ -52544,15 +52562,15 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "M 10:10 AM - 11:25 AM",
+          "time": "R 10:10 AM - 11:25 AM",
           "room": "332 (Allocated for Pharmacy)"
         },
         {
-          "time": "R 10:10 AM - 11:25 AM",
+          "time": "M 10:10 AM - 11:25 AM",
           "room": "332 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 10:10 AM - 11:25 AM \u2022 R 10:10 AM - 11:25 AM",
+      "time_slot_display": "R 10:10 AM - 11:25 AM \u2022 M 10:10 AM - 11:25 AM",
       "room_display": "332 (Allocated for Pharmacy)"
     },
     {
@@ -52778,16 +52796,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "R 03:50 PM - 05:05 PM",
-          "room": "332 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 02:25 PM - 03:40 PM",
           "room": "333 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 03:50 PM - 05:05 PM",
+          "room": "332 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 03:50 PM - 05:05 PM \u2022 M 02:25 PM - 03:40 PM",
-      "room_display": "332 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
+      "time_slot_display": "M 02:25 PM - 03:40 PM \u2022 R 03:50 PM - 05:05 PM",
+      "room_display": "333 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM402-3",
@@ -53206,16 +53224,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "W 03:50 PM - 05:05 PM",
-          "room": "FUB-201 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 03:50 PM - 05:05 PM",
           "room": "334 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 03:50 PM - 05:05 PM",
+          "room": "FUB-201 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 03:50 PM - 05:05 PM \u2022 M 03:50 PM - 05:05 PM",
-      "room_display": "FUB-201 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
+      "time_slot_display": "M 03:50 PM - 05:05 PM \u2022 W 03:50 PM - 05:05 PM",
+      "room_display": "334 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM407-2",
@@ -53420,16 +53438,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "T 03:50 PM - 05:05 PM",
-          "room": "331 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 03:50 PM - 05:05 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "T 03:50 PM - 05:05 PM",
+          "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 03:50 PM - 05:05 PM \u2022 S 03:50 PM - 05:05 PM",
-      "room_display": "331 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "S 03:50 PM - 05:05 PM \u2022 T 03:50 PM - 05:05 PM",
+      "room_display": "337 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM411-1",
@@ -53472,16 +53490,16 @@
       "status": "Closed",
       "slots": [
         {
-          "time": "S 10:10 AM - 11:25 AM",
-          "room": "FUB-202 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 10:10 AM - 11:25 AM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 10:10 AM - 11:25 AM",
+          "room": "FUB-202 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 W 10:10 AM - 11:25 AM",
-      "room_display": "FUB-202 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "W 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), FUB-202 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM412-1",
@@ -53936,16 +53954,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "S 01:00 PM - 02:15 PM",
-          "room": "335 (Allocated for Pharmacy)"
-        },
-        {
           "time": "T 01:00 PM - 02:15 PM",
           "room": "333 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 01:00 PM - 02:15 PM",
+          "room": "335 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 T 01:00 PM - 02:15 PM",
-      "room_display": "335 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
+      "time_slot_display": "T 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
+      "room_display": "333 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7102-2",
@@ -54301,8 +54319,8 @@
       "email": "",
       "section_id": 72023,
       "seat_capacity": 40,
-      "seat_taken": 30,
-      "seats_available": 10,
+      "seat_taken": 31,
+      "seats_available": 9,
       "status": "Open",
       "slots": [
         {
@@ -54327,8 +54345,8 @@
       "email": "",
       "section_id": 72024,
       "seat_capacity": 40,
-      "seat_taken": 34,
-      "seats_available": 6,
+      "seat_taken": 35,
+      "seats_available": 5,
       "status": "Open",
       "slots": [
         {
@@ -54397,8 +54415,8 @@
       "email": "",
       "section_id": 72027,
       "seat_capacity": 20,
-      "seat_taken": 11,
-      "seats_available": 9,
+      "seat_taken": 12,
+      "seats_available": 8,
       "status": "Open",
       "slots": [
         {
@@ -55660,16 +55678,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "R 08:45 AM - 10:00 AM",
-          "room": "331 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 11:35 AM - 12:50 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 08:45 AM - 10:00 AM",
+          "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 08:45 AM - 10:00 AM \u2022 M 11:35 AM - 12:50 PM",
-      "room_display": "331 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "M 11:35 AM - 12:50 PM \u2022 R 08:45 AM - 10:00 AM",
+      "room_display": "337 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7401-L-1",
@@ -55747,8 +55765,8 @@
       "email": "",
       "section_id": 72084,
       "seat_capacity": 20,
-      "seat_taken": 8,
-      "seats_available": 12,
+      "seat_taken": 9,
+      "seats_available": 11,
       "status": "Open",
       "slots": [
         {
@@ -55796,16 +55814,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "W 10:10 AM - 11:25 AM",
-          "room": "331 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 10:10 AM - 11:25 AM",
           "room": "332 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 10:10 AM - 11:25 AM",
+          "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
-      "room_display": "331 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
+      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 W 10:10 AM - 11:25 AM",
+      "room_display": "332 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7402-2",
@@ -55822,16 +55840,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "W 01:00 PM - 02:15 PM",
-          "room": "FUB-201 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 01:00 PM - 02:15 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "W 01:00 PM - 02:15 PM",
+          "room": "FUB-201 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "W 01:00 PM - 02:15 PM \u2022 M 01:00 PM - 02:15 PM",
-      "room_display": "FUB-201 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "M 01:00 PM - 02:15 PM \u2022 W 01:00 PM - 02:15 PM",
+      "room_display": "337 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7402-3",
@@ -55848,16 +55866,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "S 01:00 PM - 02:15 PM",
-          "room": "337 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 01:00 PM - 02:15 PM",
           "room": "335 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 01:00 PM - 02:15 PM",
+          "room": "337 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 W 01:00 PM - 02:15 PM",
-      "room_display": "337 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
+      "time_slot_display": "W 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
+      "room_display": "335 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7403-1",
@@ -56051,8 +56069,8 @@
       "email": "",
       "section_id": 72194,
       "seat_capacity": 40,
-      "seat_taken": 27,
-      "seats_available": 13,
+      "seat_taken": 26,
+      "seats_available": 14,
       "status": "Open",
       "slots": [
         {
@@ -56077,8 +56095,8 @@
       "email": "",
       "section_id": 72195,
       "seat_capacity": 40,
-      "seat_taken": 28,
-      "seats_available": 12,
+      "seat_taken": 29,
+      "seats_available": 11,
       "status": "Open",
       "slots": [
         {
@@ -56152,15 +56170,15 @@
       "status": "Open",
       "slots": [
         {
-          "time": "S 01:00 PM - 02:15 PM",
+          "time": "T 01:00 PM - 02:15 PM",
           "room": "331 (Allocated for Pharmacy)"
         },
         {
-          "time": "T 01:00 PM - 02:15 PM",
+          "time": "S 01:00 PM - 02:15 PM",
           "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 T 01:00 PM - 02:15 PM",
+      "time_slot_display": "T 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
       "room_display": "331 (Allocated for Pharmacy)"
     },
     {
@@ -56318,16 +56336,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "T 01:00 PM - 02:15 PM",
-          "room": "335 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 01:00 PM - 02:15 PM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "T 01:00 PM - 02:15 PM",
+          "room": "335 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 01:00 PM - 02:15 PM \u2022 S 01:00 PM - 02:15 PM",
-      "room_display": "335 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "S 01:00 PM - 02:15 PM \u2022 T 01:00 PM - 02:15 PM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7502-L-1",
@@ -56432,16 +56450,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "M 02:25 PM - 03:40 PM",
-          "room": "335 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 02:25 PM - 03:40 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "M 02:25 PM - 03:40 PM",
+          "room": "335 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 02:25 PM - 03:40 PM \u2022 W 02:25 PM - 03:40 PM",
-      "room_display": "335 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "W 02:25 PM - 03:40 PM \u2022 M 02:25 PM - 03:40 PM",
+      "room_display": "337 (Allocated for Pharmacy), 335 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7503-2",
@@ -56982,16 +57000,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "R 08:45 AM - 10:00 AM",
-          "room": "332 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 08:45 AM - 10:00 AM",
           "room": "331 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 08:45 AM - 10:00 AM",
+          "room": "332 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 08:45 AM - 10:00 AM \u2022 S 08:45 AM - 10:00 AM",
-      "room_display": "332 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
+      "time_slot_display": "S 08:45 AM - 10:00 AM \u2022 R 08:45 AM - 10:00 AM",
+      "room_display": "331 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7602-L-1",
@@ -57200,16 +57218,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "R 03:50 PM - 05:05 PM",
-          "room": "332 (Allocated for Pharmacy)"
-        },
-        {
           "time": "M 02:25 PM - 03:40 PM",
           "room": "333 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 03:50 PM - 05:05 PM",
+          "room": "332 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 03:50 PM - 05:05 PM \u2022 M 02:25 PM - 03:40 PM",
-      "room_display": "332 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
+      "time_slot_display": "M 02:25 PM - 03:40 PM \u2022 R 03:50 PM - 05:05 PM",
+      "room_display": "333 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7604-3",
@@ -57586,16 +57604,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "S 08:45 AM - 10:00 AM",
-          "room": "337 (Allocated for Pharmacy)"
-        },
-        {
           "time": "T 08:45 AM - 10:00 AM",
           "room": "331 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 08:45 AM - 10:00 AM",
+          "room": "337 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 08:45 AM - 10:00 AM \u2022 T 08:45 AM - 10:00 AM",
-      "room_display": "337 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
+      "time_slot_display": "T 08:45 AM - 10:00 AM \u2022 S 08:45 AM - 10:00 AM",
+      "room_display": "331 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7702-2",
@@ -57638,16 +57656,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "R 03:50 PM - 05:05 PM",
-          "room": "FUB-202 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 03:50 PM - 05:05 PM",
           "room": "334 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "R 03:50 PM - 05:05 PM",
+          "room": "FUB-202 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "R 03:50 PM - 05:05 PM \u2022 S 03:50 PM - 05:05 PM",
-      "room_display": "FUB-202 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
+      "time_slot_display": "S 03:50 PM - 05:05 PM \u2022 R 03:50 PM - 05:05 PM",
+      "room_display": "334 (Allocated for Pharmacy), FUB-202 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7703-2",
@@ -57738,16 +57756,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "S 10:10 AM - 11:25 AM",
-          "room": "FUB-202 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 10:10 AM - 11:25 AM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 10:10 AM - 11:25 AM",
+          "room": "FUB-202 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 W 10:10 AM - 11:25 AM",
-      "room_display": "FUB-202 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "W 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), FUB-202 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7706-1",
@@ -57790,16 +57808,16 @@
       "status": "Open",
       "slots": [
         {
-          "time": "T 03:50 PM - 05:05 PM",
-          "room": "331 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 03:50 PM - 05:05 PM",
           "room": "337 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "T 03:50 PM - 05:05 PM",
+          "room": "331 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 03:50 PM - 05:05 PM \u2022 S 03:50 PM - 05:05 PM",
-      "room_display": "331 (Allocated for Pharmacy), 337 (Allocated for Pharmacy)"
+      "time_slot_display": "S 03:50 PM - 05:05 PM \u2022 T 03:50 PM - 05:05 PM",
+      "room_display": "337 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7801-1",
@@ -57816,16 +57834,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "S 11:35 AM - 12:50 PM",
-          "room": "333 (Allocated for Pharmacy)"
-        },
-        {
           "time": "T 11:35 AM - 12:50 PM",
           "room": "332 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "S 11:35 AM - 12:50 PM",
+          "room": "333 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "S 11:35 AM - 12:50 PM \u2022 T 11:35 AM - 12:50 PM",
-      "room_display": "333 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
+      "time_slot_display": "T 11:35 AM - 12:50 PM \u2022 S 11:35 AM - 12:50 PM",
+      "room_display": "332 (Allocated for Pharmacy), 333 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7801-2",
@@ -57842,16 +57860,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "T 10:10 AM - 11:25 AM",
-          "room": "332 (Allocated for Pharmacy)"
-        },
-        {
           "time": "S 10:10 AM - 11:25 AM",
           "room": "331 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "T 10:10 AM - 11:25 AM",
+          "room": "332 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "T 10:10 AM - 11:25 AM \u2022 S 10:10 AM - 11:25 AM",
-      "room_display": "332 (Allocated for Pharmacy), 331 (Allocated for Pharmacy)"
+      "time_slot_display": "S 10:10 AM - 11:25 AM \u2022 T 10:10 AM - 11:25 AM",
+      "room_display": "331 (Allocated for Pharmacy), 332 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7801-L-1",
@@ -57956,16 +57974,16 @@
       "status": "Full",
       "slots": [
         {
-          "time": "M 03:50 PM - 05:05 PM",
-          "room": "334 (Allocated for Pharmacy)"
-        },
-        {
           "time": "W 03:50 PM - 05:05 PM",
           "room": "FUB-201 (Allocated for Pharmacy)"
+        },
+        {
+          "time": "M 03:50 PM - 05:05 PM",
+          "room": "334 (Allocated for Pharmacy)"
         }
       ],
-      "time_slot_display": "M 03:50 PM - 05:05 PM \u2022 W 03:50 PM - 05:05 PM",
-      "room_display": "334 (Allocated for Pharmacy), FUB-201 (Allocated for Pharmacy)"
+      "time_slot_display": "W 03:50 PM - 05:05 PM \u2022 M 03:50 PM - 05:05 PM",
+      "room_display": "FUB-201 (Allocated for Pharmacy), 334 (Allocated for Pharmacy)"
     },
     {
       "id": "PHRM7802-2",
@@ -59285,8 +59303,8 @@
       "email": "mmhkhan@ewubd.edu",
       "section_id": 77160,
       "seat_capacity": 5,
-      "seat_taken": 0,
-      "seats_available": 5,
+      "seat_taken": 1,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -59399,8 +59417,8 @@
       "email": "aymaan.fyroz@ewubd.edu",
       "section_id": 75864,
       "seat_capacity": 38,
-      "seat_taken": 33,
-      "seats_available": 5,
+      "seat_taken": 34,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -59421,8 +59439,8 @@
       "email": "aswariya.roy@ewubd.edu",
       "section_id": 75865,
       "seat_capacity": 38,
-      "seat_taken": 35,
-      "seats_available": 3,
+      "seat_taken": 36,
+      "seats_available": 2,
       "status": "Open",
       "slots": [
         {
@@ -60308,16 +60326,16 @@
           "room": "AB2-502"
         },
         {
-          "time": "R 01:30 PM - 03:30 PM",
-          "room": "FUB-703 (Physics Lab-2)"
-        },
-        {
           "time": "R 01:30 PM - 03:00 PM",
           "room": "FUB-301"
+        },
+        {
+          "time": "R 01:30 PM - 03:30 PM",
+          "room": "FUB-703 (Physics Lab-2)"
         }
       ],
-      "time_slot_display": "T 01:30 PM - 03:00 PM \u2022 R 01:30 PM - 03:30 PM \u2022 R 01:30 PM - 03:00 PM",
-      "room_display": "AB2-502, FUB-703 (Physics Lab-2), FUB-301"
+      "time_slot_display": "T 01:30 PM - 03:00 PM \u2022 R 01:30 PM - 03:00 PM \u2022 R 01:30 PM - 03:30 PM",
+      "room_display": "AB2-502, FUB-301, FUB-703 (Physics Lab-2)"
     },
     {
       "id": "PHY208-3",
@@ -60997,8 +61015,8 @@
       "email": "abdullahal.mamun@ewubd.edu",
       "section_id": 76614,
       "seat_capacity": 38,
-      "seat_taken": 33,
-      "seats_available": 5,
+      "seat_taken": 34,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -61505,9 +61523,9 @@
       "email": "qmrmaruf45@gmail.com",
       "section_id": 76571,
       "seat_capacity": 14,
-      "seat_taken": 14,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 13,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "MW 04:50 PM - 06:20 PM",
@@ -61689,8 +61707,8 @@
       "email": "nazmin.akter@ewubd.edu",
       "section_id": 76579,
       "seat_capacity": 38,
-      "seat_taken": 31,
-      "seats_available": 7,
+      "seat_taken": 32,
+      "seats_available": 6,
       "status": "Open",
       "slots": [
         {
@@ -61733,8 +61751,8 @@
       "email": "qmrmaruf45@gmail.com",
       "section_id": 76581,
       "seat_capacity": 38,
-      "seat_taken": 24,
-      "seats_available": 14,
+      "seat_taken": 25,
+      "seats_available": 13,
       "status": "Open",
       "slots": [
         {
@@ -61821,8 +61839,8 @@
       "email": "krubayat@ewubd.edu",
       "section_id": 76585,
       "seat_capacity": 37,
-      "seat_taken": 35,
-      "seats_available": 2,
+      "seat_taken": 36,
+      "seats_available": 1,
       "status": "Open",
       "slots": [
         {
@@ -62354,9 +62372,9 @@
       "initial": "MB",
       "email": "masum.soc@ewubd.edu",
       "section_id": 76349,
-      "seat_capacity": 38,
-      "seat_taken": 3,
-      "seats_available": 35,
+      "seat_capacity": 23,
+      "seat_taken": 5,
+      "seats_available": 18,
       "status": "Open",
       "slots": [
         {
@@ -62745,8 +62763,8 @@
       "email": "rehan.masoom@ewubd.edu",
       "section_id": 76620,
       "seat_capacity": 40,
-      "seat_taken": 32,
-      "seats_available": 8,
+      "seat_taken": 33,
+      "seats_available": 7,
       "status": "Open",
       "slots": [
         {
@@ -62889,9 +62907,9 @@
       "email": "ruma.parvin@ewubd.edu",
       "section_id": 76625,
       "seat_capacity": 40,
-      "seat_taken": 40,
-      "seats_available": 0,
-      "status": "Full",
+      "seat_taken": 39,
+      "seats_available": 1,
+      "status": "Open",
       "slots": [
         {
           "time": "MW 10:10 AM - 11:40 AM",
@@ -63033,8 +63051,8 @@
       "email": "manzuma@ewubd.edu",
       "section_id": 77251,
       "seat_capacity": 40,
-      "seat_taken": 34,
-      "seats_available": 6,
+      "seat_taken": 36,
+      "seats_available": 4,
       "status": "Open",
       "slots": [
         {
@@ -63331,8 +63349,8 @@
       "email": "",
       "section_id": 77240,
       "seat_capacity": 40,
-      "seat_taken": 20,
-      "seats_available": 20,
+      "seat_taken": 21,
+      "seats_available": 19,
       "status": "Open",
       "slots": [
         {
@@ -63577,8 +63595,8 @@
       "email": "",
       "section_id": 76017,
       "seat_capacity": 38,
-      "seat_taken": 25,
-      "seats_available": 13,
+      "seat_taken": 27,
+      "seats_available": 11,
       "status": "Open",
       "slots": [
         {
