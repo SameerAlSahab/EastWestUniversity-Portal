@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Faculty Info - EWU Student Portal</title>
+</head>
+<body background="background.jpg" bgcolor="#eeeeee">
+<font face="Times New Roman">
+
+<table width="100%" border="1" cellpadding="10" cellspacing="0" bgcolor="#ffffff">
+  <tr><td align="center">
+    <h1>East West University - Student Portal</h1>
+  </td></tr>
+  <tr><td bgcolor="#dddddd">
+    <b>Menu:</b> <a href="index.html">Home</a> | <a href="faculty.html">All Faculty Info</a>
+  </td></tr>
+</table>
+
+<br>
+
+<table width="100%" border="0" cellpadding="10" cellspacing="0" bgcolor="#ffffff">
+  <tr><td>
+    <h2>All Faculty Info</h2>
+    <p id="info">Loading data, please wait...</p>
+    <p>
+      Search: <input type="text" id="search" size="30" placeholder="name, initial, email or course">
+      Department: <select id="dept"><option value="">All Departments</option></select>
+    </p>
+    <p id="count"></p>
+    <table width="100%" border="1" cellpadding="5" cellspacing="0">
+      <thead>
+        <tr bgcolor="#dddddd">
+          <th>SL</th><th>Faculty Name</th><th>Initial</th><th>Department</th><th>Email</th><th>Courses (Section)</th><th>Class Schedule</th>
+        </tr>
+      </thead>
+      <tbody id="list"></tbody>
+    </table>
+  </td></tr>
+</table>
+
+</font>
+
+<script>
+var DATA_URL = "https://raw.githubusercontent.com/SameerAlSahab/EastWestUniversity-Portal/main/courses.json";
+var faculty = [];
+
+function get(id) { return document.getElementById(id); }
+
+// Add one cell to a row (textContent keeps the data as plain text)
+function cell(row, text) {
+  var td = row.insertCell();
+  td.textContent = text;
+  return td;
+}
+
+// Build the list of teachers from the list of course sections
+function group(courses) {
+  var found = {};
+  courses.forEach(function (c) {
+    if (!c.faculty_name || c.faculty_name === "TBA") return;
+    var key = c.faculty_name + "|" + c.initial;
+    if (!found[key]) {
+      found[key] = { name: c.faculty_name, initial: c.initial, email: c.email, depts: [], classes: [] };
+    }
+    var f = found[key];
+    if (f.depts.indexOf(c.department) === -1) f.depts.push(c.department);
+    f.classes.push(c);
+  });
+  function plain(n) { return n.replace(/^((PROF|DR|MR|MRS|MS|MD)\.?\s+)+/i, ""); }
+  return Object.keys(found).map(function (k) { return found[k]; })
+    .sort(function (a, b) { return plain(a.name).localeCompare(plain(b.name)); });
+}
+
+// Show or hide the class table under a teacher
+function toggle(row, f, button) {
+  if (row.detail) {
+    row.detail.remove();
+    row.detail = null;
+    button.value = "Show";
+    return;
+  }
+  var detail = document.createElement("tr");
+  var td = detail.insertCell();
+  td.colSpan = 7;
+  var table = document.createElement("table");
+  table.border = 1;
+  table.cellPadding = 4;
+  table.cellSpacing = 0;
+  table.align = "center";
+  table.innerHTML = "<tr bgcolor='#eeeeee'><th>Course</th><th>Section</th><th>Time</th><th>Room</th><th>Seats Taken</th><th>Status</th></tr>";
+  f.classes.forEach(function (c) {
+    var r = table.insertRow();
+    cell(r, c.course_code);
+    cell(r, c.section);
+    var time = cell(r, "");
+    var room = cell(r, "");
+    (c.slots || []).forEach(function (s) {
+      time.appendChild(document.createTextNode(s.time));
+      time.appendChild(document.createElement("br"));
+      room.appendChild(document.createTextNode(s.room));
+      room.appendChild(document.createElement("br"));
+    });
+    cell(r, c.seat_taken + " / " + c.seat_capacity);
+    cell(r, c.status);
+  });
+  td.appendChild(table);
+  row.parentNode.insertBefore(detail, row.nextSibling);
+  row.detail = detail;
+  button.value = "Hide";
+}
+
+function show() {
+  var words = get("search").value.toLowerCase().trim();
+  var dept = get("dept").value;
+  var list = get("list");
+  list.innerHTML = "";
+  var n = 0;
+
+  faculty.forEach(function (f) {
+    if (dept && f.depts.indexOf(dept) === -1) return;
+    var codes = f.classes.map(function (c) { return c.course_code; }).join(" ");
+    var text = (f.name + " " + f.initial + " " + f.email + " " + codes).toLowerCase();
+    // "cse 103" should also find "CSE103"
+    var joined = words.replace(/([a-z]{3})\s+(\d{3})/g, "$1$2");
+    if (text.indexOf(words) === -1 && text.indexOf(joined) === -1) return;
+
+    n++;
+    var row = list.insertRow();
+    cell(row, n);
+    cell(row, f.name);
+    cell(row, f.initial);
+    cell(row, f.depts.join(", "));
+    var mail = cell(row, "");
+    if (f.email) {
+      var a = document.createElement("a");
+      a.href = "mailto:" + f.email;
+      a.textContent = f.email;
+      mail.appendChild(a);
+    } else {
+      mail.textContent = "-";
+    }
+    cell(row, f.classes.map(function (c) { return c.course_code + " (" + c.section + ")"; }).join(", "));
+    var button = document.createElement("input");
+    button.type = "button";
+    button.value = "Show";
+    button.onclick = function () { toggle(row, f, button); };
+    cell(row, "").appendChild(button);
+  });
+
+  get("count").textContent = n ? "Total faculty found: " + n : "No faculty found.";
+}
+
+fetch(DATA_URL)
+  .then(function (res) {
+    if (!res.ok) throw new Error(res.status);
+    return res.json();
+  })
+  .then(function (data) {
+    faculty = group(data.courses);
+    var depts = [];
+    faculty.forEach(function (f) {
+      f.depts.forEach(function (d) { if (depts.indexOf(d) === -1) depts.push(d); });
+    });
+    depts.sort().forEach(function (d) { get("dept").add(new Option(d, d)); });
+    get("info").textContent = "Semester: " + data.semester_name + ". Data last updated: " +
+      new Date(data.last_refreshed_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) + ".";
+    get("search").oninput = show;
+    get("dept").onchange = show;
+    show();
+  })
+  .catch(function () {
+    get("info").textContent = "Could not load the data. Check your internet connection and reload the page.";
+  });
+</script>
+</body>
+</html>
